@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اليوم العالمي للإعاقة</title>
+<style>
+:root{--navy:#183b56;--teal:#2a9d8f;--gold:#e9c46a;--paper:#f5f8fa;--ink:#203040}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.9}
+header{background:linear-gradient(135deg,#183b56,#2a9d8f);color:white;text-align:center;padding:55px 20px}
+header .symbol{font-size:48px}h1{font-size:clamp(2rem,6vw,3.2rem);margin:8px 0}header p{font-size:1.15rem;margin:0}
+main{max-width:1000px;margin:auto;padding:25px 18px}
+section{background:white;border-radius:20px;padding:25px;margin:22px 0;box-shadow:0 5px 20px #183b5612}
+h2{color:var(--navy);margin-top:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.card{background:#eef7f6;border-radius:15px;padding:18px;border-top:5px solid var(--teal)}
+.card b{color:var(--navy)}.highlight{background:#fff7e5;border-right:5px solid var(--gold);padding:16px;border-radius:12px}
+button{border:0;background:var(--navy);color:white;padding:12px 20px;border-radius:10px;font:inherit;cursor:pointer;margin:5px}
+button:hover{background:var(--teal)}.choice{display:block;width:100%;text-align:right;background:#edf3f6;color:var(--ink)}
+#feedback{font-weight:bold;color:var(--teal);min-height:30px}
+footer{text-align:center;background:var(--navy);color:white;padding:25px 15px;margin-top:35px}
+footer p{margin:4px}.small{font-size:.95rem;color:#536575}
+</style>
+</head>
+<body>
+<header>
+<div class="symbol" aria-hidden="true">♿</div>
+<h1>اليوم العالمي للإعاقة</h1>
+<p>معًا نحو مجتمع شامل، يحترم الاختلاف ويتيح الفرص للجميع</p>
+</header>
+<main>
+<section>
+<h2>ما هو اليوم العالمي للإعاقة؟</h2>
+<p>يُعد اليوم العالمي للأشخاص ذوي الإعاقة مناسبة للتوعية بحقوقهم، وتعزيز مشاركتهم في المجتمع، والتأكيد على أهمية إزالة الحواجز التي قد تمنعهم من التعلم والعمل والمشاركة والاستمتاع بالحياة باستقلالية وكرامة.</p>
+<div class="highlight"><b>رسالتنا:</b> الإعاقة لا تحدد قدرات الإنسان؛ فالاحترام، وإتاحة الفرص، والبيئة الداعمة تساعد الجميع على الإبداع والإنجاز.</div>
+</section>
+<section>
+<h2>كيف نكون مجتمعًا شاملًا؟</h2>
+<div class="cards">
+<div class="card"><b>الاحترام والتقدير</b><br>نتعامل مع الجميع بلطف، ونبتعد عن السخرية أو إطلاق الألقاب المؤذية.</div>
+<div class="card"><b>تسهيل الوصول</b><br>نحافظ على الممرات خالية، ونراعي احتياجات الحركة والسمع والبصر والتواصل.</div>
+<div class="card"><b>المشاركة للجميع</b><br>نمنح كل شخص فرصة المشاركة في الأنشطة والفعاليات المدرسية.</div>
+<div class="card"><b>المساعدة باحترام</b><br>نسأل الشخص إن كان يحتاج إلى مساعدة، ولا نفترض ما يناسبه دون سؤاله.</div>
+</div>
+</section>
+<section>
+<h2>دورنا في المدرسة</h2>
+<ul>
+<li>نستخدم كلمات إيجابية ومحترمة عند الحديث عن الأشخاص ذوي الإعاقة.</li>
+<li>نساعد في جعل الأنشطة المدرسية مناسبة لمشاركة الجميع.</li>
+<li>نستمع إلى احتياجات زملائنا ونحترم اختياراتهم.</li>
+<li>ننشر الوعي بأن الاختلاف بيننا مصدر قوة وتنوع.</li>
+</ul>
+</section>
+<section>
+<h2>اختبري معلوماتك</h2>
+<p><b>1. ما الهدف من اليوم العالمي للإعاقة؟</b></p>
+<button class="choice" onclick="answer(0, false)">التركيز على الإعاقة فقط</button>
+<button class="choice" onclick="answer(0, true)">التوعية بالحقوق وتعزيز المشاركة وإزالة الحواجز</button>
+<p><b>2. ماذا نفعل قبل تقديم المساعدة لشخص؟</b></p>
+<button class="choice" onclick="answer(1, true)">نسأله إن كان يرغب في المساعدة</button>
+<button class="choice" onclick="answer(1, false)">نقرر عنه دون سؤاله</button>
+<p id="feedback" aria-live="polite"></p>
+</section>
+<section>
+<h2>عبارة اليوم</h2>
+<p class="highlight">«الاختلاف لا يقلل من قيمة أحد، ولكل إنسان حق في الاحترام والفرصة والمشاركة»</p>
+</section>
+</main>
+<footer>
+<p><b>عمل الطالبة: سارة سعيد المطيري</b></p>
+<p>مسؤولة الكشافة: جواهر العوفي</p>
+<p>مديرة المدرسة: هنادي الزهوري</p>
+</footer>
+<script>
+let score=0, answered={};
+function answer(q,correct){
+ if(answered[q]){document.getElementById('feedback').textContent='أجبتِ عن هذا السؤال مسبقًا 🌷';return;}
+ answered[q]=true;
+ if(correct){score++;document.getElementById('feedback').textContent='إجابة صحيحة! أحسنتِ 🌟';}
+ else{document.getElementById('feedback').textContent='حاولي مرة أخرى في السؤال التالي 💛';}
+ if(Object.keys(answered).length===2) document.getElementById('feedback').textContent += ' نتيجتك: '+score+' من 2.';
+}
+</script>
+</body>
+</html>
